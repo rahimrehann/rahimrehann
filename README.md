@@ -1,5 +1,5 @@
 # 👋 Hey there! I’m Rahim!
-I am a current Computing and Financial Management (CFM) student at the University of Waterloo. My interests lie at the crossroads of software engineering, forward deployed engineering, entrepreneurship, and emerging technologies like AI and Machine Learning.
+I am a current Computer Science and Finance (CFM) student at the University of Waterloo. My interests lie at the crossroads of software engineering, forward deployed engineering, entrepreneurship, and emerging technologies like AI and Machine Learning.
 
 I’m passionate about building innovative tools, learning cutting-edge technologies, and applying them to solve meaningful challenges. Whether it’s designing efficient backend systems, creating user-friendly interfaces, or exploring new technologies, I’m constantly pushing myself to grow as a developer and innovator, and I care a lot about the last mile: taking something from "it works on my machine" to something a real user actually relies on.
 
